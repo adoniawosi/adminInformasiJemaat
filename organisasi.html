@@ -7,15 +7,18 @@
     <style>
         :root { 
             --primary: #000000;
-            --accent: #2c95ca;
-            --bg: #f4f7f6;
+            --accent: #0c3f58;
+            --bg: #e3e6e5;
             --text: #2d3436;
         }
+      
         body {
             background-color: var(--bg);
             color: var(--text);
             margin: 0;
-            padding: 16px;
+            padding: 18px;
+            line-height: 1.2rem;
+             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
         }
         .wrapcontent{max-width: 500px;margin:10px auto;}
 
@@ -38,10 +41,10 @@
             box-shadow: 0 2px 8px rgba(0,0,0,0.25);
         }
 
-        .group-label { font-size: 14px; color: var(--primary); font-weight: 700; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
-        .jabatan { font-size: 11px; color: var(--primary); font-weight: 700; text-transform: uppercase; }
-        .nama { font-size: 14px; font-weight: 600; color: var(--primary); margin-bottom: 10px; }
-        .list-item { font-size: 13px; color: var(--primary); padding: 2px 0; }
+        .group-label { font-size: 16px; color: #ffffff; font-weight: 700; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; padding: 10px; border-radius: 7px 7px 0 0;}
+        .jabatan { font-size: 13px; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+        .nama { font-size: 16px; font-weight: 600; color: var(--primary); margin-bottom: 10px; }
+        .list-item { font-size: 16px; color: var(--primary); padding: 2px 0; }
     </style>
 </head>
 <body>
@@ -49,7 +52,7 @@
     <div class="section-title">Kepengurusan Majelis Jemaat</div>
     
     <div class="card">
-        <div class="group-label">Pelaksana Harian</div>
+        <div class="group-label bgtema">Pelaksana Harian Majelis Jemaat</div>
         <div class="jabatan">Ketua Jemaat</div><div class="nama">Pdt. Kiki. F.Kayoi.S.Si.Teol</div>
         <div class="jabatan">Wakil Ketua Jemaat</div><div class="nama">Pnt. F.S. Mawirampakel</div>
         <div class="jabatan">Sekretaris Jemaat</div><div class="nama">Pnt. R.A.D  Risamasu</div>
@@ -58,7 +61,7 @@
     </div>
 
     <div class="card">
-        <div class="group-label">Urusan Pelayanan & Pembinaan Jemaat</div>
+        <div class="group-label bgtema">Urusan Pelayanan & Pembinaan Jemaat</div>
         <div class="jabatan">Koordinator</div><div class="nama">Pnt.Alberth Simatupang</div>
         <div class="jabatan">Anggota</div>
         <div class="list-item">
@@ -71,7 +74,7 @@
     </div>
 
     <div class="card">
-        <div class="group-label">Urusan Misi, Penginjilan, Pemuridan & Kemitraan</div>
+        <div class="group-label bgtema">Urusan Misi, Penginjilan, Pemuridan & Kemitraan</div>
         <div class="jabatan">Koordinator</div><div class="nama">Pnt. Ivone .F.Ratulangi/Aponno</div>
         <div class="jabatan">Anggota</div>
         <div class="list-item">
@@ -86,7 +89,7 @@
     </div>
 
     <div class="card">
-        <div class="group-label">Urusan Pelayanan Kasih & Keadilan</div>
+        <div class="group-label bgtema">Urusan Pelayanan Kasih & Keadilan</div>
         <div class="jabatan">Koordinator</div><div class="nama">Pnt.Ritha Oropa/Surbakti</div>
         <div class="jabatan">Anggota</div>
         <div class="list-item">
@@ -101,7 +104,7 @@
     </div>
     
     <div class="card">
-        <div class="group-label">Urusan Sumber Daya Manusia dan Kebudayaan</div>
+        <div class="group-label bgtema">Urusan Sumber Daya Manusia dan Kebudayaan</div>
         <div class="jabatan">Koordinator</div><div class="nama">Pnt.Adri Lopulalan</div>
         <div class="jabatan">Anggota</div>
         <div class="list-item">
@@ -118,7 +121,7 @@
 
     
     <div class="card">
-        <div class="group-label">Urusan Aset, Ekonomi, Keuangan & Pembangunan</div>
+        <div class="group-label bgtema">Urusan Aset, Ekonomi, Keuangan & Pembangunan</div>
         <div class="jabatan">Koordinator</div><div class="nama">Pnt. Wesley .L.H.Samosir</div>
         <div class="jabatan">Anggota</div>
         <div class="list-item">
@@ -128,8 +131,6 @@
             4) Pnt. Ritha Y.Tumbio/Laihan<br>
             5) Sym.Jhon David Abrahams<br>
             6) Sym.Piter Tutkey<br>
-
-        
         </div>
     </div>
 
